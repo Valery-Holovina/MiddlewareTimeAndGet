@@ -1,0 +1,38 @@
+{
+  "website": {
+    "name": "My Learning Platform",
+    "version": "1.0.0",
+    "author": "Valeria",
+    "isActive": true
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "Anna",
+      "email": "anna@example.com",
+      "age": 17,
+      "skills": ["C#", "HTML", "CSS"]
+    },
+    {
+      "id": 2,
+      "name": "Mark",
+      "email": "mark@example.com",
+      "age": 18,
+      "skills": ["Python", "C++"]
+    }
+  ],
+  "courses": [
+    {
+      "id": 101,
+      "title": "ASP.NET Core Basics",
+      "durationHours": 10,
+      "level": "Beginner"
+    },
+    {
+      "id": 102,
+      "title": "Advanced C#",
+      "durationHours": 15,
+      "level": "Intermediate"
+    }
+  ]
+}
